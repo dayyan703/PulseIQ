@@ -69,11 +69,6 @@ The generated insights are based on the processed data supplied to the AI model.
 6. **Data Interpretation:** Present interactive visualizations alongside AI-generated explanations.
 
 ## How to Access the Dashboard
-
-The Power BI dashboard file is available through the following link:
-
-**[Download Power BI Dashboard (.pbix)](YOUR_GOOGLE_DRIVE_LINK)**
-
 To explore the dashboard:
 
 1. Download the PBIX file.
